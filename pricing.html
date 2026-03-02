@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pricing - EduSphere</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page">
+
+<header class="site-header">
+<div class="container nav">
+<h2>EduSphere</h2>
+
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="courses.html">Courses</a>
+<a href="pricing.html">Pricing</a>
+<a href="about.html">About</a>
+<a href="login.html">Login</a>
+</div>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+<h1>Simple, Transparent Pricing</h1>
+<p>
+Choose a plan that fits your learning journey.
+</p>
+</div>
+</section>
+
+<!-- PRICING -->
+<section class="section">
+<div class="container">
+
+<h2 class="section-title">Plans</h2>
+<p class="section-sub">
+Flexible options for individuals and teams.
+</p>
+
+<!-- Toggle -->
+
+<div class="billing-toggle">
+
+<span>Monthly</span>
+
+<input type="checkbox" id="billing-toggle">
+
+<label for="billing-toggle" class="toggle-switch"></label>
+
+<span>Yearly (Save 20%)</span>
+
+</div>
+
+<!-- STARTER -->
+<div class="glass" style="position:relative; text-align:center;">
+
+<h3>Starter</h3>
+
+<div style="position:relative; height:60px; margin:20px 0; font-size:40px; font-weight:700;">
+
+<span class="monthly-price">$0</span>
+<span class="yearly-price" style="position:absolute; left:0; right:0; opacity:0; transform:translateY(10px); transition:0.4s;">$0</span>
+
+</div>
+
+<p style="color:var(--muted); margin-bottom:30px;">
+Perfect for beginners exploring the platform.
+</p>
+
+<ul style="list-style:none; margin-bottom:40px; color:var(--muted);">
+<li>✔ 3 Courses</li>
+<li>✔ Basic Dashboard</li>
+<li>✔ Community Support</li>
+</ul>
+
+<a href="register.html" class="btn btn-outline">Get Started</a>
+
+</div>
+
+<!-- PRO -->
+<div class="glass" style="position:relative; text-align:center; border:2px solid var(--primary);">
+
+<div style="
+position:absolute;
+top:-16px;
+right:20px;
+background:linear-gradient(135deg,#6366F1,#22D3EE);
+color:white;
+padding:6px 14px;
+border-radius:20px;
+font-size:12px;
+font-weight:600;
+">
+Most Popular
+</div>
+
+<h3>Pro</h3>
+
+<div style="position:relative; height:60px; margin:20px 0; font-size:40px; font-weight:700;">
+
+<span class="monthly-price">$19/mo</span>
+<span class="yearly-price" style="position:absolute; left:0; right:0; opacity:0; transform:translateY(10px); transition:0.4s;">$190/yr</span>
+
+</div>
+
+<p style="color:var(--muted); margin-bottom:30px;">
+Ideal for serious learners accelerating their growth.
+</p>
+
+<ul style="list-style:none; margin-bottom:40px; color:var(--muted);">
+<li>✔ Unlimited Courses</li>
+<li>✔ Advanced Analytics</li>
+<li>✔ Certificates</li>
+<li>✔ Priority Support</li>
+</ul>
+
+<a href="register.html" class="btn btn-primary">Upgrade</a>
+
+</div>
+
+<!-- ENTERPRISE -->
+<div class="glass" style="position:relative; text-align:center;">
+
+<h3>Enterprise</h3>
+
+<div style="position:relative; height:60px; margin:20px 0; font-size:40px; font-weight:700;">
+
+<span class="monthly-price">$49/mo</span>
+<span class="yearly-price" style="position:absolute; left:0; right:0; opacity:0; transform:translateY(10px); transition:0.4s;">$490/yr</span>
+
+</div>
+
+<p style="color:var(--muted); margin-bottom:30px;">
+For teams and organizations scaling together.
+</p>
+
+<ul style="list-style:none; margin-bottom:40px; color:var(--muted);">
+<li>✔ Team Access</li>
+<li>✔ Custom Reports</li>
+<li>✔ Dedicated Support</li>
+</ul>
+
+<a href="register.html" class="btn btn-outline">Contact Sales</a>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<footer class="site-footer">
+<div class="container">
+<p style="color:var(--muted); padding:60px 0; text-align:center;">
+© 2026 EduSphere. All rights reserved.
+</p>
+</div>
+</footer>
+
+<!-- TOGGLE ANIMATION -->
+<style>
+#billing-toggle:checked ~ .section .monthly-price{
+opacity:0;
+transform:translateY(-10px);
+transition:0.4s;
+}
+
+#billing-toggle:checked ~ .section .yearly-price{
+opacity:1 !important;
+transform:translateY(0) !important;
+transition:0.4s;
+}
+</style>
+
+</body>
+</html>
